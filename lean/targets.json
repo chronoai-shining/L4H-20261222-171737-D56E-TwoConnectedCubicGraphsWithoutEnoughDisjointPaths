@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-171737-D56E-TwoConnectedCubicGraphsWithoutEnoughDisjointPaths",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3b17abca0f415712b0b95c448be533a684bb4548f33e4a62b4e4c6b62ee193bf",
+      "source": {
+        "revision": "06b345e3092a056e82e176b03d584bf2ad5a8fae",
+        "path": "README.md",
+        "sha256": "7511355499dba1f4fce628c8309a01601b2f672f5f609f1902bd5b475bb7bf01",
+        "authors": [
+          "Alexander K. Kelmans"
+        ],
+        "locator": "Open Problem Garden 46613, discussion, final sentence citing K1",
+        "prior_credit": "Alexander K. Kelmans constructed infinitely many two-connected cubic counterexamples. His construction gives graphs that are also bipartite and planar."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $N\\ge 0$ there exist integers $n>N$ and $k\\ge 0$ and a finite simple two-connected cubic graph on $n$ vertices with $3k\\le n$ that contains no family of $k$ pairwise vertex-disjoint paths of length two.",
+          "title": "Two-connected cubic graphs without enough disjoint three-vertex paths",
+          "value": "The examples show that weakening vertex connectivity from three to two can prevent a packing of the size allowed by the vertex count."
+        },
+        "zh": {
+          "statement": "对每个整数 $N\\ge 0$，都存在整数 $n>N$ 和 $k\\ge 0$，以及一张有 $n$ 个顶点的有限简单二连通三次图，满足 $3k\\le n$，但选不出 $k$ 条两两不共用顶点、长度为二的路径。",
+          "title": "无法选出足够多条不相交三顶点路径的二连通三次图",
+          "value": "这些例子说明，把三连通放宽为二连通后，能选出的互不相交路径条数可能达不到按顶点数计算的上限。"
+        }
+      }
+    }
+  }
 }
