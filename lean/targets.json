@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3b17abca0f415712b0b95c448be533a684bb4548f33e4a62b4e4c6b62ee193bf",
-      "source": {
-        "revision": "06b345e3092a056e82e176b03d584bf2ad5a8fae",
-        "path": "README.md",
-        "sha256": "7511355499dba1f4fce628c8309a01601b2f672f5f609f1902bd5b475bb7bf01",
-        "authors": [
-          "Alexander K. Kelmans"
-        ],
-        "locator": "Open Problem Garden 46613, discussion, final sentence citing K1",
-        "prior_credit": "Alexander K. Kelmans constructed infinitely many two-connected cubic counterexamples. His construction gives graphs that are also bipartite and planar."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $N\\ge 0$ there exist integers $n>N$ and $k\\ge 0$ and a finite simple two-connected cubic graph on $n$ vertices with $3k\\le n$ that contains no family of $k$ pairwise vertex-disjoint paths of length two.",
@@ -35,7 +23,43 @@
           "title": "无法选出足够多条不相交三顶点路径的二连通三次图",
           "value": "这些例子说明，把三连通放宽为二连通后，能选出的互不相交路径条数可能达不到按顶点数计算的上限。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty deletion set tests connectivity of the graph. A failed packing cannot have size zero. A counterexample at the exact order is admissible.",
+        "correspondence": {
+          "conclusion": "Beyond every order bound there is a two-connected cubic graph for which the required packing fails.",
+          "correspondence": "Deleting a vertex set means taking the induced graph on its complement. The degree condition concerns the original graph. The injection enforces distinctness both within a path and across different paths. The negation rules out all such injections for the chosen size.",
+          "definitions": "A single injection from the set of path indices times three positions assigns a distinct vertex to each position. Consecutive positions must be adjacent. The endpoints of a path may also be adjacent.",
+          "hypotheses": "The graph has more than two vertices and remains connected after deletion of any set of at most one vertex. Every vertex has degree three. Each path uses three distinct vertices and two successive edges. Its endpoints may also be adjacent.",
+          "reviewer": "site-review-5STpxpXfjzHzzAw0HQrNUkbA461VsDSSy_y4h7-wubM",
+          "scope": "Only connectivity is weakened in the preceding question. There are finitely many simple graphs up to any bounded order, so unbounded orders express the asserted infinitude.",
+          "source_statement": "For every integer $N\\ge 0$ there exist integers $n>N$ and $k\\ge 0$ and a finite simple two-connected cubic graph on $n$ vertices with $3k\\le n$ that contains no family of $k$ pairwise vertex-disjoint paths of length two."
+        },
+        "dependencies": "Mathlib finite simple graphs, regular degree, induced subgraphs, connectivity and embeddings of finite types. HasTriplePacking is defined in the submitted file.",
+        "domains": "Finite simple cubic graphs on standard finite vertex sets of unbounded size. Graphs are counted up to isomorphism.",
+        "evidence": {
+          "audit_sha256": "1f7d7da86b079918eaa0c3528e4429021e63d2fc2c8c973acac370f0721b289a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0b566436b36ce9ab939555b6efc09593bf51fa1abaf4bd93874074a95755df6f"
+        },
+        "nonvacuity": "Theorem 3.10 of the cited paper supplies the family and the discussion following it describes a member on seventy-two vertices.",
+        "preparer": "site-publication-06b345e3092a056e82e176b03d584bf2ad5a8fae",
+        "reviewer": "site-review-5STpxpXfjzHzzAw0HQrNUkbA461VsDSSy_y4h7-wubM",
+        "source_sha256": "7511355499dba1f4fce628c8309a01601b2f672f5f609f1902bd5b475bb7bf01",
+        "target_digest": "3b17abca0f415712b0b95c448be533a684bb4548f33e4a62b4e4c6b62ee193bf"
+      },
+      "source": {
+        "authors": [
+          "Alexander K. Kelmans"
+        ],
+        "locator": "Open Problem Garden 46613, discussion, final sentence citing K1",
+        "path": "README.md",
+        "prior_credit": "Alexander K. Kelmans constructed infinitely many two-connected cubic counterexamples. His construction gives graphs that are also bipartite and planar.",
+        "revision": "06b345e3092a056e82e176b03d584bf2ad5a8fae",
+        "sha256": "7511355499dba1f4fce628c8309a01601b2f672f5f609f1902bd5b475bb7bf01"
+      },
+      "state": "ready",
+      "target_digest": "3b17abca0f415712b0b95c448be533a684bb4548f33e4a62b4e4c6b62ee193bf"
     }
   }
 }
